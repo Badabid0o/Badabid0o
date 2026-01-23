@@ -1,7 +1,7 @@
 <!-- ===================== TYPING ANIMATION ===================== -->
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=26&pause=1200&color=22D3EE&center=true&vCenter=true&width=900&lines=Machine+Learning+Engineer;Data+Scientist;Building+Production-Ready+ML+Systems" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=26&pause=1200&color=22D3EE&center=true&vCenter=true&width=900&lines=Data+Scientist;Machine+Learning+Engineer" />
 </p>
 
 <h1 align="center">Hi 👋, I'm Abdallah Adel</h1>
