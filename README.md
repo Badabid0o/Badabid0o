@@ -6,7 +6,7 @@
 
 <h1 align="center">Hi 👋, I'm Abdallah Adel</h1>
 <p align="center">
-  <strong>Entry-Level Machine Learning Engineer | Data Scientist</strong><br/>
+  <strong>Data Scientist</strong><br/>
   Python • SQL • Machine Learning • Data Analysis • Data Visualization
 </p>
 
