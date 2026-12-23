@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="https://avatars.githubusercontent.com/u/154610653?v=4" alt="Abdallah Adel profile picture" width="220" height="220">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+    <img src="assets/hero-light.svg" alt="Monochrome LED portrait and pixel display reading ABDALLAH" width="100%">
+  </picture>
 </p>
 
 <p align="center">
